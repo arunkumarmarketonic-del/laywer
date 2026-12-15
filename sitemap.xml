@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Replace https://www.counselandchambers.example with your production domain -->
+  <url><loc>https://www.counselandchambers.example/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.counselandchambers.example/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/practice-areas.html</loc><priority>0.9</priority></url>
+  <url><loc>https://www.counselandchambers.example/constitutional-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/service-dispute.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/corporate-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/election-petition.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/land-acquisition.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/upzalr-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/society-dispute.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/civil-litigation.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/criminal-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/family-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/property-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/banking-finance-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/consumer-protection-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/employment-labour-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/intellectual-property-law.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/arbitration-dispute-resolution.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/our-team.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.counselandchambers.example/case-studies.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/legal-insights.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.counselandchambers.example/contact.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.counselandchambers.example/privacy-policy.html</loc><priority>0.4</priority></url>
+  <url><loc>https://www.counselandchambers.example/disclaimer.html</loc><priority>0.4</priority></url>
+</urlset>

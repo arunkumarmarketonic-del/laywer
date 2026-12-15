@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="emblemTitle emblemDesc">
+  <title id="emblemTitle">Counsel and Chambers — Senior Advocate Emblem</title>
+  <desc id="emblemDesc">Non-human architectural and legal crest representing Senior Advocate Ramesh Upadhyay's chambers at the Allahabad High Court since 1989.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1B2A" />
+      <stop offset="55%" stop-color="#142B49" />
+      <stop offset="100%" stop-color="#0D1B2A" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8B673" />
+      <stop offset="50%" stop-color="#C6A15B" />
+      <stop offset="100%" stop-color="#9E7B3B" />
+    </linearGradient>
+    <radialGradient id="haloGrad" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+  <rect width="800" height="600" fill="url(#haloGrad)" />
+
+  <!-- Subtle Neoclassical Colonnade Silhouettes -->
+  <g stroke="#C6A15B" stroke-opacity="0.12" stroke-width="1.5" fill="none">
+    <line x1="120" y1="60" x2="120" y2="540" />
+    <line x1="152" y1="60" x2="152" y2="540" />
+    <line x1="184" y1="60" x2="184" y2="540" />
+    <line x1="616" y1="60" x2="616" y2="540" />
+    <line x1="648" y1="60" x2="648" y2="540" />
+    <line x1="680" y1="60" x2="680" y2="540" />
+  </g>
+
+  <!-- Double Hairline Gold Architectural Frame -->
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="38" y="38" width="724" height="524" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.25" stroke-width="1" />
+
+  <!-- Circular Seal & Scales of Justice Crest -->
+  <circle cx="400" cy="242" r="118" fill="#0D1B2A" fill-opacity="0.65" stroke="url(#goldGrad)" stroke-width="2" />
+  <circle cx="400" cy="242" r="106" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 4" />
+
+  <!-- Scales of Justice Icon (Non-Human Legal Symbol) -->
+  <g transform="translate(400, 242)" stroke="url(#goldGrad)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Top Finial & Center Pillar -->
+    <circle cx="0" cy="-62" r="5" fill="#C6A15B" />
+    <line x1="0" y1="-57" x2="0" y2="52" stroke-width="3.2" />
+    <!-- Balance Beam -->
+    <path d="M -64 -34 Q 0 -46 64 -34" stroke-width="3.2" />
+    <!-- Left Scale Chains & Pan -->
+    <line x1="-60" y1="-34" x2="-78" y2="14" stroke-width="1.6" />
+    <line x1="-60" y1="-34" x2="-42" y2="14" stroke-width="1.6" />
+    <path d="M -82 14 Q -60 32 -38 14 Z" fill="#C6A15B" fill-opacity="0.2" stroke-width="2.2" />
+    <!-- Right Scale Chains & Pan -->
+    <line x1="60" y1="-34" x2="42" y2="14" stroke-width="1.6" />
+    <line x1="60" y1="-34" x2="78" y2="14" stroke-width="1.6" />
+    <path d="M 38 14 Q 60 32 82 14 Z" fill="#C6A15B" fill-opacity="0.2" stroke-width="2.2" />
+    <!-- Law Pedestal Base -->
+    <line x1="-28" y1="52" x2="28" y2="52" stroke-width="3.2" />
+    <rect x="-42" y="54" width="84" height="10" rx="2" fill="#C6A15B" fill-opacity="0.25" stroke-width="2" />
+  </g>
+
+  <!-- Editorial Typography -->
+  <text x="400" y="408" text-anchor="middle" fill="#C6A15B" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">
+    DESIGNATED SENIOR ADVOCATE
+  </text>
+  <text x="400" y="452" text-anchor="middle" fill="#FFFFFF" font-family="Playfair Display, Georgia, serif" font-size="34" font-weight="700" letter-spacing="0.5">
+    Ramesh Upadhyay
+  </text>
+  <line x1="330" y1="472" x2="470" y2="472" stroke="#C6A15B" stroke-opacity="0.65" stroke-width="1.5" />
+  <text x="400" y="502" text-anchor="middle" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="1.8">
+    ALLAHABAD HIGH COURT &middot; CHAMBERS SINCE 1989
+  </text>
+</svg>

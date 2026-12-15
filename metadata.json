@@ -1,0 +1,6 @@
+{
+  "name": "Veritas & Sterling — Advocates & Legal Consultants",
+  "description": "Indian law firm website providing structured legal information across corporate, civil, criminal, family, property, banking, consumer, employment, IP, and arbitration practice areas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

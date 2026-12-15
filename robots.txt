@@ -1,0 +1,5 @@
+# Replace placeholder domain with your live production domain before launch
+User-agent: *
+Allow: /
+
+Sitemap: https://www.counselandchambers.example/sitemap.xml
